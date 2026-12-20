@@ -1,0 +1,17 @@
+node_modules/
+*.db*
+admin.key
+public/app.*
+public/*.woff*
+.vercel
+.env*.local
+refs/
+.next/
+.env*
+*.key
+*.db*
+*.sqlite*
+*.log
+desktop.png
+phone.png
+import/

@@ -1,0 +1,13 @@
+.env*
+*.db*
+*.key
+*.png
+node_modules
+import
+test.cjs
+server.cjs
+README.md
+public/app.*
+public/*.woff*
+refs/
+.next/
